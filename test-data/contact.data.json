@@ -1,0 +1,81 @@
+{
+  "valid": {
+    "name": "Ayesha Malik",
+    "email": "ayesha.malik@example.com",
+    "phone": "03211234567",
+    "subject": "Weekend stay for two guests",
+    "message": "Assalam o Alaikum, we are planning a weekend stay in January. Could you please share the room rates and availability?"
+  },
+  "invalidEmail": "ayesha.malik.example.com",
+  "errors": {
+    "nameBlank": "(Name )?(may not|must not|should not) be (blank|empty|null)",
+    "emailBlank": "(Email )?(may not|must not|should not) be (blank|empty|null)",
+    "phoneBlank": "(Phone )?(may not|must not|should not) be (blank|empty|null)",
+    "subjectBlank": "(Subject )?(may not|must not|should not) be (blank|empty|null)",
+    "messageBlank": "(Message )?(may not|must not|should not) be (blank|empty|null)",
+    "emailFormat": "well-formed email address",
+    "phoneLength": "Phone must be between 11 and \\d+ characters",
+    "subjectLength": "Subject must be between 5 and \\d+ characters",
+    "messageLength": "Message must be between 20 and \\d+ characters"
+  },
+  "singleBlankField": [
+    {
+      "id": "TC_13_Contact_BlankName_Invalid",
+      "field": "name",
+      "errorKey": "nameBlank",
+      "title": "Name left blank"
+    },
+    {
+      "id": "TC_14_Contact_BlankMessage_Invalid",
+      "field": "message",
+      "errorKey": "messageBlank",
+      "title": "Message left blank"
+    },
+    {
+      "id": "TC_15_Contact_BlankPhone_Invalid",
+      "field": "phone",
+      "errorKey": "phoneBlank",
+      "title": "Phone left blank"
+    }
+  ],
+  "bva": [
+    {
+      "id": "TC_21_Contact_SubjectLen4_BVA",
+      "field": "subject",
+      "length": 4,
+      "expect": "reject",
+      "errorKey": "subjectLength",
+      "title": "Subject = 4 characters (min - 1)"
+    },
+    {
+      "id": "TC_22_Contact_SubjectLen100_BVA",
+      "field": "subject",
+      "length": 100,
+      "expect": "accept",
+      "title": "Subject = 100 characters (max)"
+    },
+    {
+      "id": "TC_23_Contact_MessageLen19_BVA",
+      "field": "message",
+      "length": 19,
+      "expect": "reject",
+      "errorKey": "messageLength",
+      "title": "Message = 19 characters (min - 1)"
+    },
+    {
+      "id": "TC_24_Contact_MessageLen20_BVA",
+      "field": "message",
+      "length": 20,
+      "expect": "accept",
+      "title": "Message = 20 characters (min)"
+    },
+    {
+      "id": "TC_25_Contact_PhoneLen10_BVA",
+      "field": "phone",
+      "length": 10,
+      "expect": "reject",
+      "errorKey": "phoneLength",
+      "title": "Phone = 10 characters (min - 1)"
+    }
+  ]
+}

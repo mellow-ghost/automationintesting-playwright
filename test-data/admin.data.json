@@ -1,0 +1,19 @@
+{
+  "valid": {
+    "username": "admin",
+    "password": "password"
+  },
+  "wrongPassword": {
+    "username": "admin",
+    "password": "wrong-password-123"
+  },
+  "empty": {
+    "username": "",
+    "password": ""
+  },
+  "messageSubjectPrefix": "SQA inbox check",
+  "wrongCase": {
+    "username": "admin",
+    "password": "PASSWORD"
+  }
+}

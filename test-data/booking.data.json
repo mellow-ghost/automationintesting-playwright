@@ -1,0 +1,29 @@
+{
+  "validGuest": {
+    "firstname": "Ayesha",
+    "lastname": "Malik",
+    "email": "ayesha.malik@example.com",
+    "phone": "03211234567"
+  },
+  "invalidEmailGuest": {
+    "firstname": "Ayesha",
+    "lastname": "Malik",
+    "email": "ayesha.malik.example.com",
+    "phone": "03211234567"
+  },
+  "emptyGuest": {
+    "firstname": "",
+    "lastname": "",
+    "email": "",
+    "phone": ""
+  },
+  "stayLengthNights": 2,
+  "minDaysAhead": 60,
+  "maxDaysAhead": 700,
+  "shortPhoneGuest": {
+    "firstname": "Ayesha",
+    "lastname": "Malik",
+    "email": "ayesha.malik@example.com",
+    "phone": "0321123"
+  }
+}

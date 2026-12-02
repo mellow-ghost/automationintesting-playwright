@@ -1,0 +1,25 @@
+{
+  "name": "automationintesting-playwright-framework",
+  "version": "1.0.0",
+  "description": "Playwright (TypeScript) automation framework for https://automationintesting.online/ - SQA Testing Project (CS 494)",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:home": "playwright test tests/home-navigation.spec.ts",
+    "test:contact": "playwright test tests/contact-form.spec.ts",
+    "test:admin": "playwright test tests/admin.spec.ts",
+    "test:booking": "playwright test tests/booking.spec.ts",
+    "report": "playwright show-report reports/html-report",
+    "update:excel": "python utils/update_excel.py"
+  },
+  "keywords": ["playwright", "typescript", "page-object-model", "sqa"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.64.1",
+    "@types/node": "^26.6.6"
+  }
+}
